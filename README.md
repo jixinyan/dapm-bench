@@ -46,11 +46,13 @@ limits.
 
 ## Install
 
-Linux with an NVIDIA GPU (Vulkan for SAPIEN's renderer). Clone with the HexaShell submodule:
+Linux with an NVIDIA GPU (Vulkan for SAPIEN's renderer). Clone, with the HexaShell submodule (not HexaShell's own
+submodules, which RoboTwin does not need):
 
 ```bash
-git clone --recursive https://github.com/jixinyan/dapm-bench.git
+git clone https://github.com/jixinyan/dapm-bench.git
 cd dapm-bench
+git submodule update --init third_party/hexashell
 BASE_PY=/path/to/python3.11 bash scripts/setup.sh
 source scripts/env.sh
 ```
