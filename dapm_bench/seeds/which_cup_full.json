@@ -1,0 +1,46 @@
+{
+  "easy": {
+    "dev": [
+      3,
+      4,
+      7
+    ],
+    "rejected": {
+      "0": "infeasible: grasp [-0.001, -0.047, 0.834] left (90, 0) | goto not ok left [-0.001, -0.047, 0.934] {'pitch': 90, 'yaw': 0, 'grip': 'open', 'path': 'swing'} ['exact pose out of reach; going to the closest reachable pose (5 mm, 5\u00b0 off)', 'the grasp point moves on a curve, up to 13 cm off the straight line'] | hold",
+      "1": "infeasible: no oracle.log",
+      "2": "infeasible: eye above the cup: True | grasp [-0.188, -0.048, 0.829] left (90, 0) | holding False lifted False",
+      "5": "infeasible: no oracle.log",
+      "6": "infeasible: grasp [-0.143, -1.506, 0.043] left None | goto not ok left [-0.143, -1.626, 0.04] {'pitch': 0, 'yaw': 0, 'dry_run': True, 'path': 'swing'} ['z 0.040 is at or below the table top (0.723); the grasp point must stay above it'] | goto not ok right [-0.143, -1.626, 0.04] {'pitch': 0, 'yaw': 0, 'dry_run':"
+    },
+    "feasible": {
+      "3": "solved",
+      "4": "solved",
+      "7": "solved"
+    },
+    "recheck": {
+      "3": "ok",
+      "4": "ok",
+      "7": "ok"
+    }
+  },
+  "hard": {
+    "dev": [
+      0,
+      1,
+      3
+    ],
+    "rejected": {
+      "2": "infeasible: goto not ok left [0.743, 0.003, 0.137] {'pitch': 70, 'yaw': 0, 'dry_run': True} ['z 0.137 is at or below the table top (0.729); the grasp point must stay above it'] | goto not ok left [0.743, -0.013, 0.13] {'pitch': 60, 'yaw': 0, 'dry_run': True} ['z 0.130 is at or below the table top (0.729); the g"
+    },
+    "feasible": {
+      "0": "solved",
+      "1": "solved",
+      "3": "solved"
+    },
+    "recheck": {
+      "0": "ok",
+      "1": "ok",
+      "3": "ok"
+    }
+  }
+}

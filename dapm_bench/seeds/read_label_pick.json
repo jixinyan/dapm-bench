@@ -1,0 +1,43 @@
+{
+  "easy": {
+    "dev": [
+      0,
+      1,
+      2
+    ],
+    "rejected": {},
+    "feasible": {
+      "0": "solved",
+      "1": "solved",
+      "2": "solved"
+    },
+    "recheck": {
+      "0": "ok",
+      "1": "ok",
+      "2": "ok"
+    }
+  },
+  "hard": {
+    "dev": [
+      2,
+      4,
+      6
+    ],
+    "rejected": {
+      "0": "build_error: UnStableError: Objects is unstable in seed(0), unstable objects: 115_perfume",
+      "3": "recheck: build_error: RuntimeError: cannot create buffer",
+      "1": "recheck: unstable",
+      "5": "unstable"
+    },
+    "feasible": {
+      "2": "solved",
+      "4": "solved",
+      "6": "solved"
+    },
+    "recheck": {
+      "2": "ok",
+      "4": "ok",
+      "6": "ok"
+    }
+  }
+}

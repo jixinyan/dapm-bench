@@ -1,0 +1,46 @@
+{
+  "hard": {
+    "dev": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "rejected": {},
+    "feasible": {
+      "0": "solved",
+      "1": "solved",
+      "2": "solved",
+      "3": "solved"
+    },
+    "recheck": {
+      "0": "ok",
+      "1": "ok",
+      "2": "ok",
+      "3": "ok"
+    }
+  },
+  "easy": {
+    "dev": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "rejected": {
+      "3": "clue:lid_2_not_on"
+    },
+    "feasible": {
+      "0": "solved",
+      "1": "solved",
+      "2": "solved",
+      "4": "solved"
+    },
+    "recheck": {
+      "0": "ok",
+      "1": "ok",
+      "2": "ok",
+      "4": "ok"
+    }
+  }
+}

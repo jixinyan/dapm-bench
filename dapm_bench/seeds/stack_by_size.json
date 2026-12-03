@@ -1,0 +1,40 @@
+{
+  "easy": {
+    "dev": [
+      0,
+      1,
+      2
+    ],
+    "rejected": {},
+    "feasible": {
+      "0": "solved",
+      "2": "solved",
+      "1": "solved"
+    },
+    "recheck": {
+      "0": "ok",
+      "1": "ok",
+      "2": "ok"
+    }
+  },
+  "hard": {
+    "dev": [
+      1,
+      2,
+      3
+    ],
+    "rejected": {
+      "0": "infeasible:   note: out of the right arm's reach (closest: 1 cm and 10\u00b0 off; the point is 0.22 m from the arm's base) |   reachable in | box 0 now [[0.522, -0.592, -0.0, 0.06], [0.695, -0.411, -0.0, 0.066], [0.445, -0.262, 0.734, 0.801]] bottom -0.0 on top 0.066"
+    },
+    "feasible": {
+      "2": "solved",
+      "3": "solved",
+      "1": "solved"
+    },
+    "recheck": {
+      "1": "ok",
+      "2": "ok",
+      "3": "ok"
+    }
+  }
+}

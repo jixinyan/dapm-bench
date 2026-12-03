@@ -1,0 +1,50 @@
+{
+  "easy": {
+    "dev": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "rejected": {
+      "3": "clue:lid_2_not_on"
+    },
+    "feasible": {
+      "0": "solved",
+      "1": "solved",
+      "2": "solved",
+      "4": "solved"
+    },
+    "recheck": {
+      "0": "ok",
+      "1": "ok",
+      "2": "ok",
+      "4": "ok"
+    }
+  },
+  "hard": {
+    "dev": [
+      0,
+      6,
+      7
+    ],
+    "rejected": {
+      "1": "clue:lid_2_not_on",
+      "2": "build_error: UnStableError: Objects is unstable in seed(2), unstable objects: 035_apple",
+      "3": "clue:lid_1_not_on",
+      "4": "clue:lid_3_not_on",
+      "5": "build_error: UnStableError: Objects is unstable in seed(5), unstable objects: 103_fruit",
+      "8": "infeasible:   note: fingers turned half a turn (the same grasp for an empty gripper), so the wrist camera sees upside down: pass yaw=144 from now on | pick_food right [0.285, -0.061, 0.755] holding False | done [0.321, -0.02, 0.755]"
+    },
+    "feasible": {
+      "0": "solved",
+      "6": "solved",
+      "7": "solved"
+    },
+    "recheck": {
+      "0": "ok",
+      "6": "ok",
+      "7": "ok"
+    }
+  }
+}

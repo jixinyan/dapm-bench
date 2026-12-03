@@ -1,0 +1,29 @@
+id: T03
+name: choose_by_marking
+# 0.2.0: demo v0.2's in_drawer_pick (tag demo-bench-v0.2, e1aca82 + 9df3cd5). In 0.1.0 a single drawer stood open,
+# which showed the head camera where the batteries were (2026-11-24 user ruling). Now one cabinet on each side has
+# its middle drawer pulled out to the model's stop; three batteries lie in each drawer, close behind the front
+# panel (one across the middle at 0.27, one along each side wall); the described one is the middle battery of one
+# drawer (its side is the stratum's, so 50/50), and the other drawer holds none of its kind: its middle battery is
+# the target's look-alike in hard, a clearly different kind in easy.
+version: 0.2.0
+base: PerceiveToActTask
+family: F1.2
+source: in_drawer_pick                # the demo task its in-drawer variants port
+cell: {unknown: attribute, means: come_close, decision: choose}
+skill: {type: [pick_place], strength: M1}
+plugins:
+  concealment: {type: InsideTall, kind: open_drawer, cabinets: 2, others_stay: drawer, drawer: 1, size: 1.0,
+                middle: [[0.5, 0.27]], sides: [0.08, 0.92], side_y: [0.15, 0.35], jitter: 0.01,
+                cabinet_x: [0.22, 0.24], cabinet_y: [0.15, 0.17]}
+  decision: {type: ChooseByProperty, property: marking, pool: batteries, places: 2, per_place: 3,
+             lookalikes: [0, 3], rival: {easy: unlike, hard: lookalike}}
+  destination: {type: Plate}
+variants:
+  in_drawer_plate: {}                 # the demo's configuration
+  in_drawer_basket: {destination: {type: Basket}}
+  in_drawer_box: {destination: {type: Box}}
+instruction_forms: [direct, referring]
+scene_contexts: [desk, workbench]
+conditions: {native: Si, supported: [Si]}
+real_analog: picking the right battery or fuse out of a drawer of look-alikes

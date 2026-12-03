@@ -1,0 +1,61 @@
+{
+  "easy": {
+    "dev": [
+      0,
+      1,
+      2
+    ],
+    "rejected": {},
+    "feasible": {
+      "1": "solved",
+      "2": "solved",
+      "0": "solved"
+    },
+    "deletion": {
+      "1": {
+        "ok": false,
+        "why": "pick_low left [-0.155, -0.048, 0.733] holding False risen 0.0 | pick_low left [-0.155, -0.048, 0.733] holding False risen 0.0 | done [-0.15459036539356125, -0.04829527627799334, 0.733438621914949] guessed []"
+      },
+      "2": {
+        "ok": false,
+        "why": "  reachable instead: z 0.744 (the lowest the fingertips clear the table at these angles); pitch 30 at the same point | pick_low left [-0.154, -0.041, 0.737] holding False risen 0.0 | done [-0.15403840058189755, -0.041441443303161324, 0.7371446649070987] guessed []"
+      },
+      "0": {
+        "ok": false,
+        "why": "pick_low right [0.153, -0.04, 0.757] holding False risen 0.0 | pick_low right [0.153, -0.04, 0.757] holding False risen 0.0 | done [0.1527482712812717, -0.039584566502112666, 0.7570425692077716] guessed []"
+      }
+    },
+    "recheck": {
+      "0": "ok",
+      "1": "ok",
+      "2": "ok"
+    }
+  },
+  "hard": {
+    "dev": [
+      0,
+      1,
+      2
+    ],
+    "rejected": {},
+    "feasible": {
+      "0": "solved",
+      "1": "solved",
+      "2": "solved"
+    },
+    "deletion": {
+      "0": {
+        "ok": false,
+        "why": "pick_low right [0.153, -0.04, 0.757] holding False risen 0.0 | pick_low right [0.153, -0.04, 0.757] holding False risen 0.0 | done [0.1527482712812717, -0.039584566502112666, 0.7570425692077716] guessed []"
+      },
+      "1": {
+        "ok": false,
+        "why": "pick_low left [-0.155, -0.048, 0.733] holding False risen 0.0 | pick_low left [-0.155, -0.048, 0.733] holding False risen 0.0 | done [-0.15459036539356125, -0.04829527627799334, 0.733438621914949] guessed []"
+      },
+      "2": {
+        "ok": false,
+        "why": "  note: the arm lags its command by 29 mm, held up from below: something is in the way (touching an object or the table?) |   note: the ope | goto not ok left [-0.154, -0.041, 0.753] {'pitch': 90, 'yaw': 79.6284246882359, 'gentle': True} ['the arm lags its command by 25 mm, held up from below: somet"
+      }
+    }
+  }
+}

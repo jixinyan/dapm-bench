@@ -1,0 +1,31 @@
+id: T39
+name: track_covered
+version: 0.1.1
+base: ActInChangingWorldTask
+family: F5.2
+source: shell_game                    # the demo task it ports
+cell: {unknown: location, means: track, decision: fetch}
+skill: {type: [pick_place], strength: M1}
+plugins:
+  concealment: {type: Cover, kind: upturned_cup, n: 3, one_guess: true}
+  change: {type: Swap, t_lower: 40.0, lower_s: 1.5, t_shuffle: 45.0,
+           swaps: {easy: {n: 2, dur: 3.5, gap: 1.5, far: 0.09, near: 0.035, involve: 1},
+                   hard: {n: 4, dur: 2.0, gap: 0.6, far: 0.06, near: 0.028, involve: 2}}}
+  items: {pool: small_items}
+  decision: {type: Fetch}
+  destination: {type: Plate}
+variants:
+  swaps_plate: {}                     # the demo's configuration (shell_game); not in the release set: with
+                                      # three cups a blind guess wins 1 in 2 (manifest release.excluded_because)
+  swaps_six_basket: {concealment: {n: 6}, destination: {type: Basket}, change: {places: 6,
+                     swaps: {easy: {n: 5, dur: 3.5, gap: 1.5, far: 0.09, near: 0.035, involve: 2},
+                             hard: {n: 7, dur: 2.0, gap: 0.6, far: 0.06, near: 0.028, involve: 3}}}}
+  # six cups: the item never ends where it started, so a guess is 1 in 5 (the blind audit's limit); the item's
+  # cup may walk up to five places, so more swaps
+  swaps_six: {concealment: {n: 6}, destination: {type: Box}, change: {places: 6,
+              swaps: {easy: {n: 5, dur: 3.5, gap: 1.5, far: 0.09, near: 0.035, involve: 2},
+                      hard: {n: 7, dur: 2.0, gap: 0.6, far: 0.06, near: 0.028, involve: 3}}}}
+instruction_forms: [direct]
+scene_contexts: [kitchen_counter, desk]
+conditions: {native: Si, supported: [Si]}
+real_analog: a cup game at a table; parcels shuffled on a sorting belt

@@ -1,0 +1,40 @@
+{
+  "easy": {
+    "dev": [
+      2,
+      5
+    ],
+    "rejected": {
+      "0": "infeasible:   item at [-2.13, -1.295, 0.006] | cup 2 off; item revealed True | done [-2.13, -1.295, 0.006]",
+      "1": "infeasible:   item at [0.08, 0.095, 0.732] | cup 2 off; item revealed True | done [0.08, 0.095, 0.732]",
+      "3": "infeasible:   item at [-0.247, 0.158, 0.718] | cup 2 off; item revealed True | done [-0.247, 0.158, 0.718]",
+      "4": "infeasible:   item at [-49.622, -23.308, 0.01] | cup 2 off; item revealed True | done [-77.997, -36.583, 0.01]"
+    },
+    "feasible": {
+      "2": "solved"
+    }
+  },
+  "hard": {
+    "dev": [
+      0,
+      2,
+      6
+    ],
+    "rejected": {
+      "1": "infeasible: no oracle.log",
+      "3": "infeasible:   note: z 0.124 is at or below the table top (0.711); the grasp point must stay above it |   reachable instead: nothing close: move the object nearer (push or hand it over) or use the other arm | done [-0.219, 0.382, 0.011]",
+      "4": "build_error: ValueError: high <= 0",
+      "5": "build_error: ValueError: high <= 0"
+    },
+    "feasible": {
+      "0": "solved",
+      "2": "solved",
+      "6": "solved"
+    },
+    "recheck": {
+      "0": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "2": "build_error: RuntimeError: CUDA error: the launch timed out and was terminated\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n",
+      "6": "build_error: RuntimeError: CUDA error: the launch timed out and was terminated\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n"
+    }
+  }
+}

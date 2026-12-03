@@ -1,0 +1,10 @@
+#!/bin/sh
+# On PATH ahead of the real tool (scripts/env.sh).
+# SAPIEN's import runs a bare `nvidia-smi > /dev/null` twice only to see that a driver exists
+# (sapien/_vulkan_tricks.py). Each real call queries every GPU under the driver's lock; with dozens of
+# simulators starting at once, those calls stall every GPU context and render on the server.
+# A bare call whose output is not a terminal is answered here; any other call goes to the real tool.
+if [ "$#" -eq 0 ] && [ ! -t 1 ]; then
+  exit 0
+fi
+exec "${NVIDIA_SMI_REAL:-/usr/bin/nvidia-smi}" "$@"

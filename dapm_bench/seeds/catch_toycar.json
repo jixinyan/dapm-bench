@@ -1,0 +1,68 @@
+{
+  "easy": {
+    "dev": [
+      0,
+      2,
+      3
+    ],
+    "rejected": {
+      "1": "infeasible: closed at 61.6 stop ends 58.6 holding False | closed at 70.2 stop ends 67.0 holding False | closed at 77.2 stop ends 74.2 holding False"
+    },
+    "feasible": {
+      "0": "solved",
+      "2": "solved",
+      "3": "solved"
+    },
+    "deletion": {
+      "0": {
+        "ok": false,
+        "why": "oracle start 18.56 | start t 18.6 car [0.06936124787989106, 0.2520251726311478, 0.7495455281310879] box [0.016798625513509302, -0.2600100398065157, 0.7687520626876548]"
+      },
+      "2": {
+        "ok": false,
+        "why": "oracle start 22.892 | start t 23.0 car [-0.04375967672720274, 0.24369508333609288, 0.7564617629241464] box [0.028205890953138857, -0.2600100398065157, 0.7636342886779502]"
+      },
+      "3": {
+        "ok": false,
+        "why": "oracle start 2.956 | start t 3.0 car [0.05308229924502817, 0.2469290500086579, 0.7266900674873196] box [-0.012597880512877913, -0.2600100398065157, 0.7458966020438865]"
+      }
+    },
+    "recheck": {
+      "0": "ok",
+      "2": "ok"
+    }
+  },
+  "hard": {
+    "dev": [
+      0,
+      2,
+      3
+    ],
+    "rejected": {
+      "1": "infeasible: closed at 52.0 stop ends 49.0 holding False | closed at 58.6 stop ends 55.4 holding False | closed at 65.0 stop ends 62.2 holding False"
+    },
+    "feasible": {
+      "0": "solved",
+      "2": "solved",
+      "3": "solved"
+    },
+    "deletion": {
+      "0": {
+        "ok": false,
+        "why": "oracle start 18.672 | start t 18.8 car [0.06936124787989106, 0.2520251726311478, 0.7495455281310879] box [0.016798625513509302, -0.2600100398065157, 0.7687520626876548]"
+      },
+      "2": {
+        "ok": false,
+        "why": "oracle start 23.264 | start t 23.4 car [0.015550301310869846, 0.24330209501192754, 0.7564617629241464] box [0.028205890953138857, -0.2600100398065157, 0.7636342886779502]"
+      },
+      "3": {
+        "ok": false,
+        "why": "oracle start 3.66 | start t 3.8 car [0.05308229924502817, 0.2469290500086579, 0.7266900674873196] box [-0.012597880512877913, -0.2600100398065157, 0.7458966020438865]"
+      }
+    },
+    "recheck": {
+      "0": "ok",
+      "2": "ok"
+    }
+  }
+}

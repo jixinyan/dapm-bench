@@ -1,0 +1,42 @@
+{
+  "easy": {
+    "dev": [
+      0,
+      25,
+      29
+    ],
+    "rejected": {
+      "1": "build_error: UnStableError: Objects is unstable in seed(1), unstable objects: 099_fan",
+      "2": "build_error: UnStableError: Objects is unstable in seed(2), unstable objects: 115_perfume",
+      "4": "passive:head=89",
+      "3": "infeasible:   note: the op | grasp right [0.167, -0.056, 0.747] holding False | goto not ok right [0.169, -0.059, 0.747] {'pitch': 90, 'yaw': -70.82303861377031, 'gentle': True} ['the arm lags its command by 25 mm, held up from below: something is in the way (touching an object or the table?)', 'the open finger",
+      "5": "infeasible: target bar of soap under 3 objects; M right C left | goto not ok right [0.254, 0.001, 0.783] {'pitch': 90, 'yaw': 62.548748929559906, 'gentle': True} ['the arm lags its command by 11 mm, held up from below: something is in the way (touching an object or the table?)', 'the open fingertips rest on som",
+      "6": "passive:head=267",
+      "7": "passive:head=1453",
+      "8": "passive:head=2795",
+      "9": "passive:head=83",
+      "10": "passive:head=395",
+      "11": "build_error: UnStableError: Objects is unstable in seed(11), unstable objects: 099_fan",
+      "13": "build_error: UnStableError: Objects is unstable in seed(13), unstable objects: 077_phone",
+      "14": "passive:head=2844",
+      "12": "infeasible:   note: the arm lags its command by 29 mm, held up from below: something is in the way (touching an object or the table?) |   note: the o | goto not ok right [0.233, -0.06, 0.763] {'pitch': 90, 'yaw': -81.82510917425103, 'gentle': True} ['the arm lags its command by 23 mm, held up from below: someth",
+      "15": "infeasible:   note: the arm lags its command by 30 mm, held up from below: something is in the way (touching an object or the table?) |   note: the open | goto not ok right [0.227, -0.013, 0.787] {'pitch': 90, 'yaw': 55.06972488640355, 'gentle': True} ['the arm lags its command by 25 mm, held up from below: som",
+      "16": "passive:head=2552",
+      "17": "passive:head=4882",
+      "19": "clue:target_uncovered",
+      "20": "clue:target_uncovered",
+      "21": "passive:head=1815",
+      "22": "clue:target_uncovered",
+      "18": "infeasible: goto not ok left [-0.2, -0.071, 0.772] {'pitch': 90, 'yaw': -88.62341186426315, 'gentle': True} ['the arm lags its command by 20 mm, held up from below: something is in the way (touching an object or the table?)'] | grasp left [-0.2, -0.071, 0.772] holding True | done [-0.189, -0.02, 0.767]",
+      "23": "infeasible: goto not ok left [-0.177, -0.052, 0.943] {'gentle': True} ['the gripper closed fully on the way: what it held has slipped out, or is still held by its thin side (a hold caught ~1.0 cm wide reads the same both ways) - look before opening or gripping again'] | grasp left [-0.177, -0.052, 0.746] holdin",
+      "24": "passive:head=1290",
+      "26": "infeasible: goto not ok left [-0.187, -0.036, 0.949] {'gentle': True} ['the gripper closed fully on the way: what it held has slipped out - look where it fell'] | grasp left [-0.187, -0.036, 0.758] holding True | done [-0.186, -0.044, 0.748]",
+      "27": "build_error: UnStableError: Objects is unstable in seed(27), unstable objects: 099_fan, 115_perfume",
+      "28": "passive:head=167"
+    },
+    "feasible": {
+      "0": "solved",
+      "25": "solved"
+    }
+  }
+}

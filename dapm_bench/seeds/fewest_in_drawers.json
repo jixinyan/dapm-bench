@@ -1,0 +1,96 @@
+{
+  "easy": {
+    "dev": [
+      2,
+      3,
+      4
+    ],
+    "rejected": {
+      "0": "infeasible: opened by left | looked left [0.154, -0.195, 0.97] {'pitch': 47.0, 'yaw': 0.0, 'roll': 0} at [0.122, -0.088, 0.767] | goto not ok right [0.027, -0.236, 0.767] {'pitch': 90, 'yaw': 0.0, 'gentle': True} ['the arm lags its command by 14 mm, held up from below: something is in the way (touching an objec",
+      "1": "infeasible:   note: t | loose block held False | loose at [-0.03637340535111827, -0.23440265256847181, 0.7467624178103897]"
+    },
+    "feasible": {
+      "2": "solved",
+      "3": "solved",
+      "4": "solved"
+    },
+    "recheck": {
+      "2": "ok",
+      "3": "ok",
+      "4": "ok"
+    }
+  },
+  "hard": {
+    "dev": [
+      9,
+      55,
+      56
+    ],
+    "rejected": {
+      "0": "infeasible:   note: the arm lags its command by 83 mm, held down from above: it is pushing the left arm (55 mm off its own pose) - move the arms apar | pushed closed right (-0.1123, -0.0423, 0.8225) | loose at [-0.1542290978822236, -0.02387702919495461, 0.7585249281520638] travel 0.04696587473154068",
+      "1": "infeasible:   note: the g | pushed closed right (-0.0923, -0.032, 1.0159) | loose at [-0.14210942071399116, -0.028117012480791098, 0.9525421584969467] travel 0.06527107954025269",
+      "2": "infeasible:   note: the g | pushed closed right (-0.0991, -0.0309, 1.0219) | loose at [-0.10659301546944938, -0.03898986155966694, 0.960184318376984] travel 0.0622878298163414",
+      "3": "infeasible: goto not ok left [0.099, -0.083, 0.902] {'path': 'swing'} ['the grasp point moves on a curve, up to 8 cm off the straight line and 6 cm below its lower end', 'the arm lags its command by 6 mm, held down from above: something is in the way (touching an object or the table?)'] | pushed closed left Non",
+      "4": "infeasible: looked right [-0.1, -0.202, 1.072] {'pitch': 47.0, 'yaw': 0.0, 'roll': 0} at [-0.132, -0.095, 0.869] | pick_top left [0.0, -0.21, 0.767] holding True | loose block held True",
+      "5": "infeasible: goto not ok left [-0.094, -0.02, 0.859] {'path': 'line', 'gentle': True, 'contact': True} ['the arm lags its command by 6 mm, held back along its path: something is in the way (touching an object or the table?)'] | pushed closed left (-0.0928, -0.0257, 0.8599) | loose at [-0.16036849908649042, 0.100",
+      "6": "infeasible: goto not ok right [0.091, -0.006, 0.864] {'path': 'line', 'gentle': True, 'contact': True} ['the arm lags its command by 6 mm, held back along its path: something is in the way (touching an object or the table?)'] | pushed closed right roll 90 (0.0893, -0.0116, 0.8659) | loose at [0.1533113659141165",
+      "7": "infeasible: goto not ok right [0.106, -0.023, 0.974] {'path': 'line', 'gentle': True, 'contact': True} ['the arm lags its command by 5 mm, held back along its path: something is in the way (touching an object or the table?)'] | pushed closed right roll 90 (0.1054, -0.0281, 0.9745) | loose at [0.1577491676291596",
+      "8": "infeasible: pushed closed left roll 90 None | push: no way left 0.095 -0.155 | loose at [0.1620833448274607, -0.043919200552956575, 0.764800296889226] travel 0.1561119258403778",
+      "11": "infeasible:   note: the arm lags its command by 81 mm, held up fro | pushed closed right roll 90 (0.0103, 0.0307, 0.829) | loose at [0.493915501261148, 0.18779511882558564, 0.7448077266391468] travel 2.640481611138057e-09",
+      "12": "infeasible: goto not ok right [0.17, -0.185, 1.092] {'grip': 0.0, 'path': 'swing', 'pitch': 75, 'yaw': 0, 'roll': 0} ['exact pose out of reach; going to the closest reachable pose (5 mm, 6\u00b0 off); it tilts what it holds by 6\u00b0', 'the grasp point moves on a curve, up to 4 cm off the straight line'] | goto not ok r",
+      "13": "infeasible: goto not ok right [0.089, -0.024, 0.853] {'path': 'line', 'gentle': True, 'contact': True} ['the arm lags its command by 5 mm, held back along its path: something is in the way (touching an object or the table?)'] | pushed closed right roll 90 (0.0881, -0.0295, 0.8539) | loose at [0.0370457805579198",
+      "14": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "15": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "16": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "17": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "18": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "19": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "20": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "21": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "22": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "23": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "24": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "25": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "26": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "27": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "28": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "29": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "30": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "31": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "32": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "33": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "34": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "35": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "36": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "37": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "38": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "39": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "40": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "41": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "42": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "43": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "44": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "45": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "46": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "47": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "48": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "49": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "50": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "51": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "52": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "53": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "54": "infeasible: no oracle.log",
+      "10": "infeasible: goto not ok right [0.097, -0.017, 0.975] {'path': 'line', 'gentle': True, 'contact': True} ['the arm lags its command by 5 mm, held back along its path: something is in the way (touching an object or the table?)'] | pushed closed right roll 90 (0.0958, -0.0221, 0.9748) | loose at [0.3136360593772906"
+    },
+    "feasible": {
+      "55": "solved",
+      "9": "solved",
+      "56": "solved"
+    },
+    "recheck": {
+      "9": "build_error: RuntimeError: vk::PhysicalDevice::createDeviceUnique: ErrorInitializationFailed",
+      "55": "build_error: RuntimeError: CUDA error: the launch timed out and was terminated\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n",
+      "56": "build_error: RuntimeError: CUDA error: the launch timed out and was terminated\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n"
+    }
+  }
+}

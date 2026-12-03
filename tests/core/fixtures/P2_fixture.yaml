@@ -1,0 +1,21 @@
+id: T99
+name: fixture_fetch
+version: 0.0.1
+base: ActToPerceiveTask
+family: F2.1
+source: ""
+cell: {unknown: location, means: open, decision: fetch}
+skill: {type: [open_close, pick_place], strength: M1}
+plugins:
+  concealment: {type: ClosedPlace, kind: drawer, size: 0.7, cabinets: {easy: 1, hard: 2}}
+  items: {pool: drawer_items}
+  decision: {type: Fetch}
+  destination: {type: Plate}
+  distractors: {type: OtherCategory, n: {easy: 0, hard: 2}}
+variants:
+  plate: {}
+  basket: {destination: {type: Box, x: {easy: [0.9, 1.0], hard: [0.0, 1.0]}}}   # a Basket, or a Box by the middle: lint
+instruction_forms: [direct, indirect]
+scene_contexts: [desk, workbench]
+conditions: {native: Si, supported: [Si]}
+real_analog: desk drawers holding small tools

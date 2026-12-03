@@ -1,0 +1,48 @@
+{
+  "easy": {
+    "dev": [
+      0,
+      1,
+      4
+    ],
+    "rejected": {
+      "2": "infeasible: goto not ok left [0.16, 0.013, 0.797] {'pitch': 85, 'yaw': 64.19745024106595, 'dry_run': True} [\"out of the left arm's reach (closest: 2 cm and 22\u00b0 off; the point is 0.63 m from the arm's base)\"] | goto not ok left [0.16, 0.013, 0.797] {'pitch': 80, 'yaw': 64.19745024106595, 'dry_run': True} [\"out o",
+      "3": "passive:head=166"
+    },
+    "feasible": {
+      "0": "solved",
+      "1": "solved",
+      "4": "solved"
+    },
+    "recheck": {
+      "0": "ok",
+      "1": "ok",
+      "4": "ok"
+    }
+  },
+  "hard": {
+    "dev": [
+      9,
+      14,
+      15
+    ],
+    "rejected": {
+      "0": "passive:head=80",
+      "2": "build_error: UnStableError: Objects is unstable in seed(2), unstable objects: 115_perfume",
+      "1": "infeasible: holding True lifted True | goto not ok right [-0.001, -0.254, 0.819] {'gentle': True} ['the gripper closed fully on the way: what it held has slipped out - look where it fell'] | placed; item at [0.063, -0.073, 0.735]",
+      "3": "infeasible: goto not ok left [0.172, 0.005, 0.778] {'pitch': 85, 'yaw': 60.41988403718088, 'dry_run': True} [\"out of the left arm's reach (closest: 2 cm and 21\u00b0 off; the point is 0.63 m from the arm's base)\"] | goto not ok left [0.172, 0.005, 0.778] {'pitch': 80, 'yaw': 60.41988403718088, 'dry_run': True} [\"out",
+      "4": "infeasible: goto not ok right [-0.164, -0.001, 0.8] {'pitch': 85, 'yaw': -72.73893897186102, 'dry_run': True} [\"out of the right arm's reach (closest: 2 cm and 23\u00b0 off; the point is 0.63 m from the arm's base)\"] | goto not ok right [-0.164, -0.001, 0.8] {'pitch': 80, 'yaw': -72.73893897186102, 'dry_run': True} ",
+      "6": "passive:head=409",
+      "8": "passive:head=205",
+      "5": "infeasible: goto not ok left [0.151, -0.001, 0.779] {'pitch': 85, 'yaw': 71.47683501253246, 'dry_run': True} [\"out of the left arm's reach (closest: 2 cm and 19\u00b0 off; the point is 0.61 m from the arm's base)\"] | goto not ok left [0.151, -0.001, 0.779] {'pitch': 80, 'yaw': 71.47683501253246, 'dry_run': True} [\"o",
+      "7": "infeasible: goto not ok left [0.28, -0.036, 0.799] {'pitch': 85, 'yaw': 47.69936724715285, 'dry_run': True} [\"out of the left arm's reach (closest: 4 cm and 33\u00b0 off; the point is 0.69 m from the arm's base)\"] | goto not ok left [0.28, -0.036, 0.799] {'pitch': 80, 'yaw': 47.69936724715285, 'dry_run': True} [\"out",
+      "10": "passive:head=283",
+      "12": "passive:head=131",
+      "11": "infeasible: goto not ok right [-0.145, 0.005, 0.799] {'pitch': 85, 'yaw': -79.56691991098333, 'dry_run': True} [\"out of the right arm's reach (closest: 2 cm and 21\u00b0 off; the point is 0.62 m from the arm's base)\"] | goto not ok right [-0.145, 0.005, 0.799] {'pitch': 80, 'yaw': -79.56691991098333, 'dry_run': True",
+      "13": "infeasible: no oracle.log"
+    },
+    "feasible": {
+      "9": "solved"
+    }
+  }
+}

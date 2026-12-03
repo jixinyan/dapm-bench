@@ -1,0 +1,56 @@
+{
+  "easy": {
+    "dev": [
+      0,
+      1,
+      2
+    ],
+    "rejected": {},
+    "feasible": {
+      "0": "solved",
+      "1": "solved",
+      "2": "solved"
+    },
+    "deletion": {
+      "0": {
+        "ok": false,
+        "why": "held True at 0.749 | the marker is not seen in the hand: assume it hangs straight | done {'center': [-0.14640029108797253, -0.012597474693493418, 0.7426287329632443], 'axis': [-0.9997201769098023, 0.0229695181419185, -0.0057198506164226615], 'length': 0.19218203502233375, 'top_z': 0.7534950138054978"
+      },
+      "1": {
+        "ok": false,
+        "why": "held True at 0.738 | the marker is not seen in the hand: assume it hangs straight | done {'center': [0.13806287225271813, 0.007595660141609239, 0.73425405563892], 'axis': [-0.9608421870206291, 0.27363948630297696, 0.04362978440023024], 'length': 0.19179971299022003, 'top_z': 0.7504658555439131, 'til"
+      },
+      "2": {
+        "ok": false,
+        "why": "the marker is not seen in the hand: assume it hangs straight | goto not ok right [-0.158, -0.003, 0.945] {'pitch': 0.0, 'yaw': 0.0, 'roll': 0, 'gentle': True} ['the arm lags its command by 5 mm, pushed sideways: something is in the way (touching an object or the table?)'] | done {'center': [0.133782"
+      }
+    }
+  },
+  "hard": {
+    "dev": [
+      0,
+      1,
+      2
+    ],
+    "rejected": {},
+    "feasible": {
+      "0": "solved",
+      "1": "solved",
+      "2": "solved"
+    },
+    "deletion": {
+      "0": {
+        "ok": false,
+        "why": "held True at 0.749 | the marker is not seen in the hand: assume it hangs straight | done {'center': [-0.14640029108797253, -0.012597474693493418, 0.7426287329632443], 'axis': [-0.9997201769098023, 0.0229695181419185, -0.0057198506164226615], 'length': 0.19218203502233375, 'top_z': 0.7534950138054978"
+      },
+      "1": {
+        "ok": false,
+        "why": "held True at 0.738 | the marker is not seen in the hand: assume it hangs straight | done {'center': [0.13806287225271813, 0.007595660141609239, 0.73425405563892], 'axis': [-0.9608421870206291, 0.27363948630297696, 0.04362978440023024], 'length': 0.19179971299022003, 'top_z': 0.7504658555439131, 'til"
+      },
+      "2": {
+        "ok": false,
+        "why": "held True at 0.744 | the marker is not seen in the hand: assume it hangs straight | done {'center': [0.13378277785621534, -0.02056741505337331, 0.7403110798044586], 'axis': [-0.9697642756481576, 0.24010847160915127, 0.04364983413373391], 'length': 0.19179971299022003, 'top_z': 0.7565237181951762, 't"
+      }
+    }
+  }
+}

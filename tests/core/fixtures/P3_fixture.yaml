@@ -1,0 +1,17 @@
+id: T93
+name: fixture_insert
+version: 0.0.1
+base: PerceiveWhileActingTask
+family: F3.1
+cell: {unknown: current_position, means: look_around, decision: place_precisely}
+skill: {type: [insert], strength: M2}
+plugins:
+  items: {pool: markers}
+  decision: {type: PlacePrecisely}
+  skill: {type: Insert, receptacle: cup}
+  offsets: {type: GraspSlip, slip_deg: {easy: [32.0, 40.0], hard: [26.0, 31.0]}}
+variants:
+  cup: {}
+  pencup: {skill: {receptacle: pencup}}
+instruction_forms: [direct]
+scene_contexts: [desk, workbench]

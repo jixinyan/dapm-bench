@@ -1,0 +1,34 @@
+id: T24
+name: insert
+version: 0.1.1
+base: PerceiveWhileActingTask
+family: F3.1
+source: pen_into_cup                  # the demo task it ports
+cell: {unknown: current_position, means: look_around, decision: place_precisely}
+skill: {type: [insert], strength: M2}
+plugins:
+  items: {pool: markers}
+  decision: {type: PlacePrecisely}
+  skill: {type: Insert, receptacle: {easy: cup, hard: pencup}, depth_m: 0.02, max_tilt_deg: 50.0}
+  # tolerance: the lean a lower end hanging 9.6 cm below the grasp may keep and still enter the mouth
+  offsets: {type: GraspSlip, slip_deg: {easy: [32.0, 40.0], hard: [26.0, 31.0]}, tolerance_deg: {easy: 24.0, hard: 18.0}}
+variants:
+  pen_cup: {}                         # the demo's configuration (pen_into_cup); not in the release set: its
+                                      # slip is half solved by a guess at its side (release.excluded_because)
+  # grasped near the end that points up (grasp_at: 0.15 of its length from it), the marker hangs 16 cm below the hand.
+  # Not in the release set: a constant correction must land outside the tolerance in >= 80 % of slips, so the slip
+  # must span 5x the tolerance, and the pen cup funnels in leans of 13.5 deg and more (the frozen oracle, which
+  # does not correct, solved -8.7, -9.0, +9.9, -13.6 deg slips): 68 deg; the grasp holds 42.5 deg at most (larger
+  # slips fell out of the fingers). [2, 42] is the widest feasible span; release.excluded_because says why
+  pen_end: {skill: {receptacle: pencup, grasp_at: 0.15},
+            offsets: {slip_deg: {easy: [2.0, 42.0], hard: [2.0, 42.0]}, tolerance_deg: {easy: 13.5, hard: 13.5}}}
+  # (pen_end_deep, the same 3 cm deep, was the third variant until 2026-12-02: its records are in data/retired/)
+  # the pen cup narrowed (its width only, receptacle_width) so that a lean of more than tolerance_deg misses the
+  # mouth: the slip the grasp holds, [2, 42], then spans 5x the tolerance and neither the mean nor a guessed side
+  # lands within it more than 20 % of the time. Widths and tolerances from the frozen oracle's misses (to measure)
+  pen_end_narrow: {skill: {receptacle: pencup, grasp_at: 0.15, receptacle_width: {easy: 0.65, hard: 0.55}},
+                   offsets: {slip_deg: {easy: [2.0, 42.0], hard: [2.0, 42.0]}, tolerance_deg: {easy: 7.0, hard: 6.0}}}
+instruction_forms: [direct]
+scene_contexts: [desk, workbench]
+conditions: {native: Si, supported: [Si]}
+real_analog: putting a pen into a pen holder, a utensil into a jar

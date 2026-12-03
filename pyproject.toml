@@ -1,0 +1,25 @@
+[project]
+name = "dapm-bench"
+version = "1.0.0"
+description = "DAPM-Bench: active perception with manipulation, on RoboTwin 2.0"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+dependencies = ["numpy", "pyyaml"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["dapm_bench*"]
+
+[tool.setuptools.package-data]
+"*" = ["*.json", "*.yaml", "*.md", "*.py"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["sim: needs the simulator's venv and a GPU (run with $ROBOTWIN_PY -m pytest -m sim)"]
+addopts = "-m 'not sim'"

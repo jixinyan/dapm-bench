@@ -1,0 +1,16 @@
+id: T98
+name: fixture_static
+version: 0.0.1
+base: ActToPerceiveTask
+family: F2.1
+cell: {unknown: location, means: open, decision: fetch}
+skill: {type: [pick_place], strength: M1}
+plugins:
+  items: {type: StaticItem}
+  concealment: {type: StaticPlace}
+  decision: {type: Fetch}
+  destination: {type: StaticPlate}
+variants:
+  only: {}
+instruction_forms: [direct]
+scene_contexts: [desk]

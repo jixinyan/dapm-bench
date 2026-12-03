@@ -1,0 +1,79 @@
+{
+  "easy": {
+    "dev": [
+      0,
+      1,
+      2
+    ],
+    "rejected": {},
+    "feasible": {
+      "2": "solved",
+      "0": "solved",
+      "1": "solved"
+    },
+    "deletion": {
+      "2": {
+        "ok": false,
+        "why": "level grasp left 0.0 0.08 0.02 [-0.204, -0.003, 0.835] | holding False | try 6 did False bottle at [-0.204, -0.003, 0.824] tilt 0.1 standing False"
+      },
+      "0": {
+        "ok": false,
+        "why": "level grasp right 0.0 0.12 0.0 [0.183, 0.013, 0.824] | holding False | try 6 did False bottle at [0.183, 0.013, 0.834] tilt 0.2 standing False"
+      },
+      "1": {
+        "ok": false,
+        "why": "level grasp right 0.0 0.12 0.0 [0.175, 0.008, 0.814] | holding False | try 6 did False bottle at [0.175, 0.008, 0.824] tilt 0.6 standing False"
+      }
+    },
+    "recheck": {
+      "0": "ok",
+      "1": "ok",
+      "2": "ok"
+    }
+  },
+  "hard": {
+    "dev": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "rejected": {
+      "0": "infeasible: goto not ok left [0.067, 0.33, 0.819] {'dry_run': True, 'pitch': 45.0, 'yaw': 115.79356034708667, 'roll': 0, 'path': 'swing'} [\"out of the left arm's reach (closest: 11 cm and 82\u00b0 off; the point is 0.83 m from the arm's base)\"] | goto not ok right [0.067, 0.33, 0.819] {'dry_run': True, 'pitch': 45.0"
+    },
+    "feasible": {
+      "2": "solved",
+      "1": "solved",
+      "3": "solved",
+      "4": "solved",
+      "5": "solved"
+    },
+    "deletion": {
+      "2": {
+        "ok": false,
+        "why": "level grasp left 0.0 0.08 0.02 [-0.204, -0.003, 0.835] | holding False | try 6 did False bottle at [-0.204, -0.003, 0.824] tilt 0.1 standing False"
+      },
+      "1": {
+        "ok": false,
+        "why": "level grasp right 0.0 0.12 0.0 [0.175, 0.008, 0.814] | holding False | try 6 did False bottle at [0.175, 0.008, 0.824] tilt 0.6 standing False"
+      },
+      "3": {
+        "ok": true,
+        "why": "solved at 39.300000000000004 s (facts frozen at 4.296 s)"
+      },
+      "4": {
+        "ok": false,
+        "why": "level grasp left 0.0 0.12 0.02 [-0.229, 0.033, 0.847] | holding False | try 6 did False bottle at [-0.229, 0.033, 0.838] tilt 0.3 standing False"
+      },
+      "5": {
+        "ok": false,
+        "why": "level grasp left 0.0 0.08 0.02 [-0.228, 0.029, 0.826] | holding False | try 6 did False bottle at [-0.228, 0.029, 0.817] tilt 0.1 standing False"
+      }
+    },
+    "recheck": {
+      "1": "ok",
+      "2": "ok"
+    }
+  }
+}

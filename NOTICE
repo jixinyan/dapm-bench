@@ -1,0 +1,9 @@
+DAPM-Bench
+Copyright 2026 the DAPM-Bench authors
+
+This product depends on, and does not include:
+- RoboTwin 2.0 (MIT License), https://github.com/RoboTwin-Platform/RoboTwin, and its object and robot assets;
+- HexaShell (Apache License 2.0), https://github.com/HexaFuture/HexaShell, as a git submodule at third_party/hexashell;
+- SAPIEN 3, https://github.com/haosulab/SAPIEN, through RoboTwin.
+
+dapm_bench/backends/robotwin/vendor/ holds copies of this project's own demo task files (see SOURCES.md there).

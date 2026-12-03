@@ -1,0 +1,23 @@
+id: T32
+name: retrieve_after_disturbance
+version: 0.1.0
+base: ReperceiveAfterActingTask
+family: F4.1
+source: pull_tray_retrieve            # the demo task it ports
+cell: {unknown: current_position, means: look_again, decision: fetch}
+skill: {type: [pick_place], strength: M1}
+plugins:
+  change: {type: PullTray, tray_x: [-0.08, 0.08], tray_y: [0.21, 0.24], far_edge: 0.345, object_dy: 0.035,
+           object_dx: 0.07, friction: [0.3, 0.8], tray_mass: 0.3, object_mass: {easy: 0.2, hard: 0.2},
+           near_y: 0.04, max_pull: 0.30}
+  items: {pool: tray_objects, noun: {easy: can, hard: bottle}}
+  decision: {type: Fetch}
+  destination: {type: Plate}
+variants:
+  tray_plate: {}                      # the demo's configuration
+  tray_box: {destination: {type: Box, size: 1.3}}
+  tray_coaster: {destination: {type: Coaster}}
+instruction_forms: [direct, referring]
+scene_contexts: [kitchen_counter, workbench]
+conditions: {native: Si, supported: [Si]}
+real_analog: a mug pulled closer on a tray, a dish towed on a placemat

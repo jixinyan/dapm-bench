@@ -1,0 +1,59 @@
+{
+  "hard": {
+    "dev": [
+      0,
+      2,
+      4
+    ],
+    "rejected": {
+      "1": "infeasible: goto not ok right [-0.002, 0.039, 0.8] {'path': 'line', 'gentle': True, 'contact': True} ['the arm lags its command by 14 mm, held up from below: something is in the way (touching an object or the table?)'] | target held right True True | goto not ok right [0.33, -0.2, 0.8] {'gentle': True, 'contact",
+      "3": "infeasible:   reachable instead: pitch 60 at the same point | goto not ok right [0.006, 0.052, 0.788] {'path': 'line', 'gentle': True, 'contact': True} ['the arm lags its command by 16 mm, held up from below: something is in the way (touching an object or the table?)'] | target held right True True"
+    },
+    "feasible": {
+      "0": "solved",
+      "2": "solved",
+      "4": "solved"
+    },
+    "deletion": {
+      "0": {
+        "ok": false,
+        "why": "  reachable instead: z 0.828 (same x, y and angles); pitch 60 at the same point | goto not ok left [-0.021, 0.031, 0.81] {'path': 'line', 'gentle': True, 'contact': True} ['the arm lags its command by 5 mm, held up from below: something is in the way (touching an object or the table?)'] | target hel"
+      },
+      "2": {
+        "ok": false,
+        "why": "  reachable instead: z 0.807 (same x, y and angles); pitch 60 at the same point | goto not ok right [0.005, 0.024, 0.805] {'path': 'line', 'gentle': True, 'contact': True} ['the arm lags its command by 6 mm, held up from below: something is in the way (touching an object or the table?)'] | target he"
+      },
+      "4": {
+        "ok": false,
+        "why": "  reachable instead: pitch 60 at the same point | goto not ok left [-0.008, 0.054, 0.809] {'path': 'line', 'gentle': True, 'contact': True} ['the arm lags its command by 6 mm, held up from below: something is in the way (touching an object or the table?)'] | target held left False False"
+      }
+    }
+  },
+  "easy": {
+    "dev": [
+      0,
+      1,
+      2
+    ],
+    "rejected": {},
+    "feasible": {
+      "0": "solved",
+      "1": "solved",
+      "2": "solved"
+    },
+    "deletion": {
+      "0": {
+        "ok": false,
+        "why": "  reachable instead: z 0.825 (same x, y and angles); pitch 60 at the same point | goto not ok left [-0.021, 0.031, 0.81] {'path': 'line', 'gentle': True, 'contact': True} ['the arm lags its command by 5 mm, held up from below: something is in the way (touching an object or the table?)'] | target hel"
+      },
+      "1": {
+        "ok": false,
+        "why": "  reachable instead: z 0.796 (same x, y and angles); pitch 60 at the same point | goto not ok right [0.002, 0.026, 0.799] {'path': 'line', 'gentle': True, 'contact': True} ['the arm lags its command by 6 mm, held up from below: something is in the way (touching an object or the table?)'] | target he"
+      },
+      "2": {
+        "ok": false,
+        "why": "go_by failed right (0, 0, 0.06) NotExecuted Move right: NOT executed \u2014 target (-0.010, -0.022, 1.116) pitch 60 yaw 40 roll -90 |   note: out of the right arm's reach (closest: 1 cm and 11\u00b0 off; the point is 0.51 m from the arm's base) |   reachable"
+      }
+    }
+  }
+}

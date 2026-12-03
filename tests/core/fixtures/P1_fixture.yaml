@@ -1,0 +1,17 @@
+id: T91
+name: fixture_choose
+version: 0.0.1
+base: PerceiveToActTask
+family: F1.2
+cell: {unknown: attribute, means: come_close, decision: choose}
+skill: {type: [pick_place], strength: M1}
+plugins:
+  concealment: {type: InsideTall, kind: open_drawer, others_stay: drawer}
+  decision: {type: ChooseByProperty, property: marking, pool: batteries, n: {easy: 3, hard: 4},
+             lookalike_pair: {easy: [], hard: [0, 3]}}
+  destination: {type: Plate}
+variants:
+  plate: {}
+  basket: {destination: {type: Basket}}
+instruction_forms: [direct, referring]
+scene_contexts: [desk, workbench]

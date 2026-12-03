@@ -1,0 +1,36 @@
+{
+  "easy": {
+    "dev": [
+      3,
+      7,
+      8
+    ],
+    "rejected": {
+      "0": "passive:head=1570",
+      "1": "passive:head=761",
+      "2": "passive:head=502",
+      "4": "passive:head=1543",
+      "5": "passive:head=1737",
+      "6": "passive:head=1291"
+    }
+  },
+  "hard": {
+    "dev": [
+      0,
+      8,
+      12
+    ],
+    "rejected": {
+      "1": "passive:head=1977",
+      "2": "passive:head=526",
+      "3": "passive:head=354",
+      "4": "passive:head=1242",
+      "5": "passive:head=1118",
+      "6": "passive:head=1658",
+      "7": "passive:head=300",
+      "9": "passive:head=1797",
+      "10": "passive:head=1134",
+      "11": "passive:head=506"
+    }
+  }
+}

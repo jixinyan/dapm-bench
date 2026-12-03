@@ -1,0 +1,24 @@
+{
+  "easy": {
+    "dev": [
+      0,
+      3,
+      4
+    ],
+    "rejected": {
+      "1": "passive:head=743",
+      "2": "passive:head=6550"
+    }
+  },
+  "hard": {
+    "dev": [
+      0,
+      3,
+      4
+    ],
+    "rejected": {
+      "1": "passive:head=370",
+      "2": "passive:head=5057"
+    }
+  }
+}

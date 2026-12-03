@@ -1,0 +1,17 @@
+id: T94
+name: fixture_tray
+version: 0.0.1
+base: ReperceiveAfterActingTask
+family: F4.1
+cell: {unknown: current_position, means: look_again, decision: fetch}
+skill: {type: [pick_place], strength: M1}
+plugins:
+  change: {type: PullTray, near_y: 0.04, max_pull: 0.30}
+  items: {pool: tray_objects, noun: {easy: can, hard: bottle}}
+  decision: {type: Fetch}
+  destination: {type: Plate}
+variants:
+  plate: {}
+  basket: {destination: {type: Basket}}
+instruction_forms: [direct, referring]
+scene_contexts: [kitchen_counter, workbench]

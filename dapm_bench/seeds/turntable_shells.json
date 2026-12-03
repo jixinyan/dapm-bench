@@ -1,0 +1,56 @@
+{
+  "easy": {
+    "dev": [
+      0,
+      1,
+      2
+    ],
+    "rejected": {},
+    "feasible": {
+      "0": "solved",
+      "1": "solved",
+      "2": "solved"
+    },
+    "deletion": {
+      "0": {
+        "ok": false,
+        "why": "descent took 0.84 s; arrived 323.55 s after the plan | item held False item bottom 0.742 | done [0.049, -0.036, 0.763]"
+      },
+      "1": {
+        "ok": false,
+        "why": "descent took 2.47 s; arrived 96.87 s after the plan | item held False item bottom 0.73 | done [0.065, -0.017, 0.752]"
+      },
+      "2": {
+        "ok": false,
+        "why": "descent took 2.26 s; arrived 11.73 s after the plan | item held False item bottom 0.736 | done [-0.074, 0.032, 0.744]"
+      }
+    }
+  },
+  "hard": {
+    "dev": [
+      0,
+      1,
+      2
+    ],
+    "rejected": {},
+    "feasible": {
+      "0": "solved",
+      "1": "solved",
+      "2": "solved"
+    },
+    "deletion": {
+      "0": {
+        "ok": false,
+        "why": "descent took 1.12 s; arrived 6.1 s after the plan | item held False item bottom 0.742 | done [-0.013, -0.054, 0.763]"
+      },
+      "1": {
+        "ok": false,
+        "why": "goto not ok right [0.072, 0.039, 0.872] {'gentle': True} ['exact pose out of reach; going to the closest reachable pose (5 mm, 5° off)'] | item held False item bottom 0.73 | done [0.073, 0.006, 0.752]"
+      },
+      "2": {
+        "ok": false,
+        "why": "descent took 1.47 s; arrived 15.28 s after the plan | item held False item bottom 0.736 | done [-0.044, -0.041, 0.744]"
+      }
+    }
+  }
+}

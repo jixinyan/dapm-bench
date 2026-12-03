@@ -1,0 +1,38 @@
+{
+  "hard": {
+    "dev": [
+      0,
+      1,
+      2
+    ],
+    "rejected": {},
+    "feasible": {
+      "0": "solved",
+      "1": "solved",
+      "2": "solved"
+    },
+    "recheck": {
+      "0": "ok",
+      "1": "ok",
+      "2": "ok"
+    }
+  },
+  "easy": {
+    "dev": [
+      0,
+      1,
+      2
+    ],
+    "rejected": {},
+    "feasible": {
+      "0": "solved",
+      "1": "solved",
+      "2": "solved"
+    },
+    "recheck": {
+      "0": "ok",
+      "1": "ok",
+      "2": "ok"
+    }
+  }
+}

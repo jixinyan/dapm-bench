@@ -1,0 +1,31 @@
+{
+  "easy": {
+    "dev": [
+      1,
+      4
+    ],
+    "rejected": {
+      "2": "build_error: UnStableError: Objects is unstable in seed(2), unstable objects: 039_mug",
+      "3": "build_error: UnStableError: Objects is unstable in seed(3), unstable objects: 039_mug",
+      "0": "infeasible: no oracle.log"
+    },
+    "feasible": {
+      "1": "solved",
+      "4": "solved"
+    }
+  },
+  "hard": {
+    "dev": [],
+    "rejected": {
+      "0": "infeasible: goto not ok right [0.064, -0.038, 0.806] {'path': 'line', 'gentle': True, 'contact': True} ['the arm lags its command by 32 mm, held up from below: something is in the way (touching an object or the table?)'] | set again: handle 95.2 | set again: handle 24.6",
+      "1": "infeasible: no oracle.log",
+      "2": "infeasible: no oracle.log",
+      "3": "infeasible: lowered handle -0.9 hand (89.71, 72.57, 0.0) | opened handle 1.6 hand (90.0, 72.77, 0.0) | placed; axis [0.043, -0.002, 0.72] coaster [0.038, -0.001] handle 1.7 tilt 1.4",
+      "4": "infeasible: no oracle.log",
+      "5": "infeasible: no oracle.log"
+    },
+    "feasible": {
+      "0": "solved"
+    }
+  }
+}

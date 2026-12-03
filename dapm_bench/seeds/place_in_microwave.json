@@ -1,0 +1,59 @@
+{
+  "easy": {
+    "dev": [
+      0,
+      3,
+      4
+    ],
+    "rejected": {
+      "1": "build_error: UnStableError: Objects is unstable in seed(1), unstable objects: 115_perfume",
+      "2": "build_error: UnStableError: Objects is unstable in seed(2), unstable objects: 099_fan"
+    },
+    "feasible": {
+      "0": "solved",
+      "3": "solved",
+      "4": "solved"
+    },
+    "deletion": {
+      "0": {
+        "ok": false,
+        "why": "camera arm at [-0.145, -0.311, 1.012] pitch 29 yaw -20 | released {'offset': 0.24735198749159445, 'on_coaster': False} tilt 0.0 | done {'offset': 0.24735198749159445, 'on_coaster': False}"
+      },
+      "3": {
+        "ok": false,
+        "why": "camera arm at [-0.175, -0.311, 1.001] pitch 28 yaw -24 | released {'offset': 0.26820349363839724, 'on_coaster': False} tilt 0.1 | done {'offset': 0.26820349363839724, 'on_coaster': False}"
+      },
+      "4": {
+        "ok": false,
+        "why": "camera arm at [-0.178, -0.303, 1.023] pitch 27 yaw -24 | released {'offset': 0.2573504517942399, 'on_coaster': False} tilt 0.0 | done {'offset': 0.2573504517942399, 'on_coaster': False}"
+      }
+    }
+  },
+  "hard": {
+    "dev": [
+      0,
+      1,
+      2
+    ],
+    "rejected": {},
+    "feasible": {
+      "0": "solved",
+      "1": "solved",
+      "2": "solved"
+    },
+    "deletion": {
+      "0": {
+        "ok": false,
+        "why": "camera arm at [-0.132, -0.312, 1.012] pitch 29 yaw -18 | released {'offset': 0.25554433976969476, 'on_coaster': False} tilt 0.0 | done {'offset': 0.25554433976969476, 'on_coaster': False}"
+      },
+      "1": {
+        "ok": false,
+        "why": "camera arm at [-0.145, -0.319, 1.001] pitch 28 yaw -20 | released {'offset': 0.2592870695812656, 'on_coaster': False} tilt 0.1 | done {'offset': 0.2592870695812656, 'on_coaster': False}"
+      },
+      "2": {
+        "ok": false,
+        "why": "camera arm at [-0.135, -0.318, 1.007] pitch 29 yaw -17 | released {'offset': 0.26369605880230035, 'on_coaster': False} tilt 0.1 | done {'offset': 0.26369605880230035, 'on_coaster': False}"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "easy": {
+    "dev": [
+      0,
+      3,
+      5
+    ],
+    "rejected": {
+      "1": "build_error: UnStableError: Objects is unstable in seed(1), unstable objects: 107_soap",
+      "2": "passive:head=1784",
+      "4": "passive:head=944"
+    }
+  },
+  "hard": {
+    "dev": [
+      0,
+      3,
+      5
+    ],
+    "rejected": {
+      "1": "build_error: UnStableError: Objects is unstable in seed(1), unstable objects: 006_hamburg",
+      "2": "build_error: UnStableError: Objects is unstable in seed(2), unstable objects: 006_hamburg",
+      "4": "passive:head=2143"
+    }
+  }
+}

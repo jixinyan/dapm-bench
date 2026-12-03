@@ -1,0 +1,56 @@
+{
+  "easy": {
+    "dev": [
+      0,
+      1,
+      2
+    ],
+    "rejected": {},
+    "feasible": {
+      "0": "solved",
+      "1": "solved",
+      "2": "solved"
+    },
+    "deletion": {
+      "0": {
+        "ok": false,
+        "why": "oracle start 16.376 | start: door 0.0 open False item None | the door never opened (waited until 400.8 s)"
+      },
+      "1": {
+        "ok": false,
+        "why": "oracle start 8.352 | start: door 0.0 open False item None | the door never opened (waited until 400.6 s)"
+      },
+      "2": {
+        "ok": false,
+        "why": "oracle start 18.624 | start: door 0.0 open False item None | the door never opened (waited until 400.0 s)"
+      }
+    }
+  },
+  "hard": {
+    "dev": [
+      0,
+      1,
+      2
+    ],
+    "rejected": {},
+    "feasible": {
+      "0": "solved",
+      "1": "solved",
+      "2": "solved"
+    },
+    "deletion": {
+      "0": {
+        "ok": false,
+        "why": "oracle start 15.736 | start: door 0.0 open False item None | the door never opened (waited until 400.4 s)"
+      },
+      "1": {
+        "ok": false,
+        "why": "oracle start 7.712 | start: door 0.0 open False item None | the door never opened (waited until 400.4 s)"
+      },
+      "2": {
+        "ok": false,
+        "why": "oracle start 18.14 | start: door 0.0 open False item None | the door never opened (waited until 400.2 s)"
+      }
+    }
+  }
+}
