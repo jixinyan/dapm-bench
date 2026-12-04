@@ -2,11 +2,11 @@
 real time with real arm motion, through the agents' own robot API.
 
     # debug: run the oracle on some seeds, print what happened (the seed records are not touched)
-    $HEXASHELL_PY -m dapm_bench.validate.feasible --task drawer_fetch --tier easy --seeds 0 3 --gpu 2
+    $AGENT_PY -m dapm_bench.validate.feasible --task drawer_fetch --tier easy --seeds 0 3 --gpu 2
     # validate: oracle every unchecked dev seed; rejected ones are replaced by new seeds until --need pass
-    $HEXASHELL_PY -m dapm_bench.validate.feasible --task drawer_fetch --tier easy --need 3 --gpu 2 --record
+    $AGENT_PY -m dapm_bench.validate.feasible --task drawer_fetch --tier easy --need 3 --gpu 2 --record
     # V9 deletion check: the frozen oracle on every dev seed (or --seeds); passes if it solves <= 20% of them
-    $HEXASHELL_PY -m dapm_bench.validate.feasible --task pen_into_cup --tier easy --deletion --gpu 6
+    $AGENT_PY -m dapm_bench.validate.feasible --task pen_into_cup --tier easy --deletion --gpu 6
 
 Runs in the agent venv (HexaShell's client); each run starts its own server in ``$ROBOTWIN_PY``.
 Writes into ``dapm_bench/seeds/<task>.json`` (with ``--record``): ``feasible`` {seed: note}, and moves seeds the

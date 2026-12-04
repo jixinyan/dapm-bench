@@ -1,9 +1,9 @@
 """The R1 validation driver for template tasks: generate and build instances, run the oracle on each, run the
-area's deletion check, write the manifests. Runs in the HexaShell venv (``$HEXASHELL_PY``).
+area's deletion check, write the manifests. Runs in the HexaShell venv (``$AGENT_PY``).
 
-    $HEXASHELL_PY -m dapm_bench.validate.pipeline run --task T11_fetch_from_closed.drawer_plate [--tiers easy hard]
-    $HEXASHELL_PY -m dapm_bench.validate.pipeline status --tasks all [--json]
-    $HEXASHELL_PY -m dapm_bench.validate.pipeline compare --pairs T11_fetch_from_closed.drawer_plate=drawer_fetch \
+    $AGENT_PY -m dapm_bench.validate.pipeline run --task T11_fetch_from_closed.drawer_plate [--tiers easy hard]
+    $AGENT_PY -m dapm_bench.validate.pipeline status --tasks all [--json]
+    $AGENT_PY -m dapm_bench.validate.pipeline compare --pairs T11_fetch_from_closed.drawer_plate=drawer_fetch \
         [--demo-seeds-dir DIR] [--demo-tasks-dir DIR]
 
 ``run``, per tier: a record written under an older template version is rebuilt first (instances --revalidate).

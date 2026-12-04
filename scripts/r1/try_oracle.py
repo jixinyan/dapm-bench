@@ -1,7 +1,7 @@
 """One oracle job of a template task with some primitive cells replaced, recorded nowhere: an experiment that leaves
 the seed records and the running pipelines' oracle alone. Runs in the HexaShell venv, inside a GPU slot.
 
-    $HEXASHELL_PY scripts/r1/try_oracle.py T11_fetch_from_closed.drawer_basket easy 20006 ~/scratch/try \\
+    $AGENT_PY scripts/r1/try_oracle.py T11_fetch_from_closed.drawer_basket easy 20006 ~/scratch/try \\
         --cell areas/prim_drawer.py=/tmp/prim_drawer.py [--method oracle_frozen]
 """
 

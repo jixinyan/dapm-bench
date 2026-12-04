@@ -179,30 +179,30 @@ Areas are summarised by a macro IS rate (mean over tasks) with a Wilson 95% inte
 
 ## How to run
 
-Load the environment first: `source scripts/env.sh` (`$ROBOTWIN_PY` for the simulator, `$HEXASHELL_PY` for
-agents). Pick cards with `--gpu`/`--gpus` (and `HEXA_EGL_DEVICE`); cards listed in `$DAPM_GPUS_AVOID` are never
+Load the environment first: `source scripts/env.sh` (`$ROBOTWIN_PY` for the simulator, `$AGENT_PY` for
+agents). Pick cards with `--gpu`/`--gpus` (and `RENDER_GPU`); cards listed in `$DAPM_GPUS_AVOID` are never
 used. An agent needs an OpenAI-compatible model endpoint: `--set api_base=URL --set api_key_file=FILE`.
 
 **One task with its oracle** (an oracle video and `result.json` under `--out`):
 
 ```bash
-HEXA_EGL_DEVICE=1 $HEXASHELL_PY -m dapm_bench.validate.feasible --task drawer_fetch --tier easy --seeds 0 --gpu 1 --out /tmp/demo_one
+RENDER_GPU=1 $AGENT_PY -m dapm_bench.validate.feasible --task drawer_fetch --tier easy --seeds 0 --gpu 1 --out /tmp/demo_one
 ```
 
-**One task with an agent** (HexaShell, a generic multimodal coding agent):
+**One task with your agent** (see [evaluate-your-agent.md](evaluate-your-agent.md) for `--agent`):
 
 ```bash
-$HEXASHELL_PY experiments/compare.py --tasks drawer_fetch --tiers easy --seeds-per 1 --methods hexashell --gpus 1 --parallel 1 --out /tmp/demo_agent --set api_base=URL --set api_key_file=FILE
+$AGENT_PY experiments/compare.py --tasks drawer_fetch --tiers easy --seeds-per 1 --methods mine --agent "mine=CMD" --gpus 1 --parallel 1 --out /tmp/demo_agent --set api_base=URL --set api_key_file=FILE
 ```
 
-**The Lite set** (the first dev seed of every task × tier; the baseline and both oracles), then its table:
+**The Lite set** (the first dev seed of every task × tier; both oracles), then its table:
 
 ```bash
-$HEXASHELL_PY experiments/compare.py --tasks demo --tiers easy hard --seeds-per 1 --methods hexashell oracle oracle_frozen --gpus 1,3,4 --parallel 6 --out experiments/results/lite --set api_base=URL --set api_key_file=FILE
+$AGENT_PY experiments/compare.py --tasks demo --tiers easy hard --seeds-per 1 --methods oracle oracle_frozen --gpus 1,3,4 --parallel 6 --out experiments/results/lite
 ```
 
 ```bash
-$HEXASHELL_PY -m dapm_bench.eval.lite experiments/results/lite --out showcase/results.json
+$AGENT_PY -m dapm_bench.eval.lite experiments/results/lite --out showcase/results.json
 ```
 
 **Validation** (seeds, live oracle, deletion test, recheck), resumable, packed several jobs per card:
@@ -218,11 +218,11 @@ bash scripts/validate_demo.sh
 **The showcase** (start views and an oracle video per task × tier, then a self-contained page):
 
 ```bash
-$HEXASHELL_PY -m dapm_bench.tools.media --tasks demo --out showcase/media --gpu 1
+$AGENT_PY -m dapm_bench.tools.media --tasks demo --out showcase/media --gpu 1
 ```
 
 ```bash
-$HEXASHELL_PY -m dapm_bench.tools.showcase --tasks demo --media showcase/media/media.json --results showcase/results.json --out showcase
+$AGENT_PY -m dapm_bench.tools.showcase --tasks demo --media showcase/media/media.json --results showcase/results.json --out showcase
 ```
 
 ## Known limits (all for R1)

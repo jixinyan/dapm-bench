@@ -35,7 +35,7 @@ done
 export STEPS
 
 [ -f scripts/env.sh ] && source scripts/env.sh
-STATUS_PY=${STATUS_PY:-${HEXASHELL_PY:-python3}}
+STATUS_PY=${STATUS_PY:-${AGENT_PY:-python3}}
 export PYTHONPATH="$PWD${PYTHONPATH:+:$PYTHONPATH}"
 
 status_json() { $STATUS_PY -m dapm_bench.validate.status --tasks $TASKS --json; }
@@ -80,7 +80,7 @@ PY
 # ---- slot scheduling -------------------------------------------------------------------------------------------
 declare -A ours=() launched=() bench=() foreign=() freemb=() busy_tt=()
 
-OUR_VENVS=${OUR_VENVS:-"$ROBOTWIN_VENV $HEXASHELL_VENV"}   # a process from one of these is the benchmark's
+OUR_VENVS=${OUR_VENVS:-"$ROBOTWIN_VENV $AGENT_VENV"}   # a process from one of these is the benchmark's
 is_ours_pid() {
   local pid=$1 v
   for v in $OUR_VENVS; do
@@ -150,8 +150,8 @@ claim() { ours[$1]=$(( ${ours[$1]:-0} + 1 )); launched[$1]="${launched[$1]:-} $(
 command_for() {   # task tier step gpu
   case "$3" in
     seeds)    echo "CUDA_VISIBLE_DEVICES=$4 HEXA_EGL_DEVICE=$4 \$ROBOTWIN_PY -m dapm_bench.validate.seeds --task $1 --tier $2 --need 3 --merge" ;;
-    feasible) echo "CUDA_VISIBLE_DEVICES=$4 HEXA_EGL_DEVICE=$4 \$HEXASHELL_PY -m dapm_bench.validate.feasible --task $1 --tier $2 --need 3 --gpu $4 --record" ;;
-    deletion) echo "CUDA_VISIBLE_DEVICES=$4 HEXA_EGL_DEVICE=$4 \$HEXASHELL_PY -m dapm_bench.validate.feasible --task $1 --tier $2 --deletion --gpu $4" ;;
+    feasible) echo "CUDA_VISIBLE_DEVICES=$4 HEXA_EGL_DEVICE=$4 \$AGENT_PY -m dapm_bench.validate.feasible --task $1 --tier $2 --need 3 --gpu $4 --record" ;;
+    deletion) echo "CUDA_VISIBLE_DEVICES=$4 HEXA_EGL_DEVICE=$4 \$AGENT_PY -m dapm_bench.validate.feasible --task $1 --tier $2 --deletion --gpu $4" ;;
     recheck)  echo "CUDA_VISIBLE_DEVICES=$4 HEXA_EGL_DEVICE=$4 \$ROBOTWIN_PY -m dapm_bench.validate.seeds --task $1 --tier $2 --recheck" ;;
     replace)  echo "(drop rechecked seeds of $1 $2) && CUDA_VISIBLE_DEVICES=$4 HEXA_EGL_DEVICE=$4 \$ROBOTWIN_PY -m dapm_bench.validate.seeds --task $1 --tier $2 --need 3 --merge" ;;
   esac

@@ -23,7 +23,7 @@ and checked by the deletion and blind tests.
 3. **Run the pipeline** on each variant task (`<id>_<name>.<variant>`):
 
    ```bash
-   $HEXASHELL_PY -m dapm_bench.validate.pipeline run --task T11_fetch_from_closed.drawer_box
+   $AGENT_PY -m dapm_bench.validate.pipeline run --task T11_fetch_from_closed.drawer_box
    ```
 
    Per tier it builds dev instances until 3 pass their build checks, runs V7 (the oracle with real arm motion)
@@ -62,8 +62,8 @@ A new kind of hiding, change, skill or destination needs three pieces, one per l
 |---|---|---|
 | templates, plugins, drafts, strata, quotas, lint, instructions, manifests, blind risks | `dapm_bench/core/`, `dapm_bench/templates/` | any |
 | the generic oracle's interpreter | `dapm_bench/oracles/areas/interpret.py` | any robot API with `O()` facts |
-| realizers, predicates, scene dressing, gripper geometry | `dapm_bench/backends/robotwin/` | RoboTwin + HexaShell |
-| primitive cells | `dapm_bench/oracles/areas/prim_*.py` | HexaShell's robot API (`goto`, `gripper`, `home`) |
+| realizers, predicates, scene dressing, gripper geometry | `dapm_bench/backends/robotwin/` | RoboTwin + the agent runtime |
+| primitive cells | `dapm_bench/oracles/areas/prim_*.py` | the agent runtime's robot API (`goto`, `gripper`, `home`) |
 | build checks, V7/V9/blind driver, GPU slots | `dapm_bench/validate/instances.py`, `pipeline.py`, `gpus.py` | RoboTwin |
 
 The backend interface a second simulator has to provide, as the RoboTwin backend does:
@@ -72,7 +72,7 @@ The backend interface a second simulator has to provide, as the RoboTwin backend
   `area_task(name).draft(tier, seed)`, and answers `check_success`, `key_positions`, `oracle_info` (facts,
   conds, area, plan), `start_codes`, `measured`, `stages`.
 - A realizer per `(kind, type)` the templates use, with the contract of section 2.
-- Primitive cells for its robot API, or HexaShell's robot API over it.
+- Primitive cells for its robot API, or the agent runtime's robot API over it.
 - `instances.build_check(world, task, tier, seed, sha)` for its world.
 
 The core and the templates do not change; the plugins' facts are the contract.

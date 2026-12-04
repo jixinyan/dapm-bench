@@ -2,7 +2,7 @@
 
     python -m dapm_bench.tools.media --tasks demo --out showcase/media --gpu G [--tiers easy hard] [--force]
 
-Run it in the agent venv ($HEXASHELL_PY) on the simulator machine. For each task x tier, on the first dev seed:
+Run it in the agent venv ($AGENT_PY) on the simulator machine. For each task x tier, on the first dev seed:
 
 * the start sheet ``<task>_<tier>.png`` (overview and the agent's three cameras) is rendered by a subprocess in the
   SAPIEN venv ($ROBOTWIN_PY, ``--render-only``), which also reports the exact instruction text the agent gets

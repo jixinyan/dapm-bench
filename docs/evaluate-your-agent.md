@@ -8,7 +8,7 @@ evaluator starts the server and the agent for each episode and scores the server
 
 ```bash
 source scripts/env.sh            # or your own: $ROBOTWIN_PY (simulator), the agent's Python
-python experiments/compare.py --methods mine hexashell --tasks demo --tiers easy hard --seeds-per 3 \
+python experiments/compare.py --methods mine --tasks demo --tiers easy hard --seeds-per 3 \
     --gpus 0 --parallel 3 --out results/my_agent \
     --agent "mine=python my_agent.py --socket {socket} --task {task} --seed {seed} --tier {tier} --out {out}"
 ```
@@ -27,10 +27,10 @@ Each row has `success`, `success_time_s` (simulated seconds), and `informed`: a 
 a picture the agent asked for showed the task's key information before it (`key_seen_s`). A success without it
 was a guess; report informed successes.
 
-The built-in methods are a baseline and the oracles: `hexashell`, one HexaShell agent through the benchmark's
-harness (`dapm_bench/harness/`; it needs an OpenAI-compatible model endpoint, `--set api_base=URL --set
-api_key_file=FILE`), and the scripted `oracle` (privileged poses: every validated seed is solvable by real arm
-motion), with `oracle_frozen`, whose privileged facts stay those of its first call.
+The built-in methods are the scripted oracles: `oracle` (privileged poses: every validated seed is solvable by real
+arm motion), and `oracle_frozen`, whose privileged facts stay those of its first call. An agent built on the
+benchmark's harness (`dapm_bench/harness/`) needs an OpenAI-compatible model endpoint, `--set api_base=URL --set
+api_key_file=FILE`.
 
 ## The episode
 
@@ -57,7 +57,7 @@ Readings (`proprio[arm]`): `joints` (6, rad), `flange` (4 x 4 pose in the world)
 (0.2 s each), `success`, `over`.
 
 World frame: x to the robot's right, y away from it, z up; the table top is at z = 0.74 m. For inverse
-kinematics, HexaShell's arm model (`third_party/hexashell/hexashell/motion`) works on these readings.
+kinematics, `dapm_bench/tools/reach_map.py` shows how to call the bundled arm model on these readings.
 
 Two agents may share one robot: each connection moves only the arms it holds
 (`claim(arms=[...])`), and the server merges their commands.

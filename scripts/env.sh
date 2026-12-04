@@ -6,23 +6,23 @@ export DAPM_ROOT
 export HEXASHELL_ROOT="${HEXASHELL_ROOT:-$DAPM_ROOT/third_party/hexashell}"
 export DAPM_WS="${DAPM_WS:-$HOME/.dapm-bench}"
 
-# Python environments: the simulator (RoboTwin's runtime, made by HexaShell's setup_robotwin.sh) and the agents
-# (HexaShell's requirements.txt)
+# Python environments: the simulator (RoboTwin's runtime, cuRobo, the assets) and the agents
 export ROBOTWIN_VENV="${ROBOTWIN_VENV:-$DAPM_WS/venvs/robotwin}"
 export ROBOTWIN_DATA="${ROBOTWIN_DATA:-$DAPM_WS/data/robotwin}"
 export ROBOTWIN_PY="$ROBOTWIN_VENV/bin/python"
-export HEXASHELL_VENV="${HEXASHELL_VENV:-$DAPM_WS/venvs/hexashell}"
-export HEXASHELL_PY="$HEXASHELL_VENV/bin/python"
+export AGENT_VENV="${AGENT_VENV:-$DAPM_WS/venvs/agent}"
+export AGENT_PY="$AGENT_VENV/bin/python"
 
-# HexaShell's SAM3 service (agents that segment pictures): its Python and checkpoint, see HexaShell's README
+# the SAM3 service (agents that segment pictures): its Python, checkpoint, port and start script
 export SAM3_PYTHON="${SAM3_PYTHON:-python}"
 export SAM3_CHECKPOINT_PATH="${SAM3_CHECKPOINT_PATH:-$DAPM_WS/checkpoints/sam3/sam3.pt}"
 export SAM3_PORT="${SAM3_PORT:-18300}"
 export SAM3_URL="http://127.0.0.1:$SAM3_PORT"
+export SAM3_SERVICE="$HEXASHELL_ROOT/scripts/sam3_service.sh"
 
-# HexaShell's own scripts read this file instead of their config/env.sh
+# what the agent runtime's own scripts read
 export HEXASHELL_ENV="$DAPM_ROOT/scripts/env.sh"
-export HEXASHELL_PYTHON="$HEXASHELL_PY"
+export HEXASHELL_PYTHON="$AGENT_PY"
 export HEXASHELL_ROBOTWIN_PYTHON="$ROBOTWIN_PY"
 export HEXASHELL_ROBOTWIN_ENV="$ROBOTWIN_DATA/env.sh"
 

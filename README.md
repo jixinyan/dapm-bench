@@ -34,9 +34,8 @@ Project page: <https://jixinyan.github.io/coact-page/>
   [docs/evaluate-your-agent.md](docs/evaluate-your-agent.md), `examples/minimal_agent.py`).
 - **The evaluator** (`experiments/compare.py`, `dapm_bench/eval/`): one episode per job, several at once, scored by
   the server's success check, with the informed-success rule.
-- **A reference harness** (`dapm_bench/harness/`): [HexaShell](https://github.com/HexaFuture/HexaShell)'s agent,
-  unmodified, playing the real-time episodes. The scripted oracles run through it, and so does the single-agent
-  baseline (`--methods hexashell`).
+- **A reference harness** (`dapm_bench/harness/`): a generic coding agent's runtime playing the real-time episodes.
+  The scripted oracles run through it.
 
 Every task satisfies the same rules: exactly one object fits the instruction, the instruction states every
 condition the success check tests, no place that may hold the answer starts in a state that singles it out, a
@@ -46,40 +45,40 @@ limits.
 
 ## Install
 
-Linux with an NVIDIA GPU (Vulkan for SAPIEN's renderer). Clone, with the HexaShell submodule (not HexaShell's own
+Linux with an NVIDIA GPU (Vulkan for SAPIEN's renderer). Clone, with the agent runtime's submodule (not its own
 submodules, which RoboTwin does not need):
 
 ```bash
 git clone https://github.com/jixinyan/dapm-bench.git
 cd dapm-bench
-git submodule update --init third_party/hexashell
+git submodule update --init
 BASE_PY=/path/to/python3.11 bash scripts/setup.sh
 source scripts/env.sh
 ```
 
 `scripts/setup.sh` builds two virtual environments outside the checkout (under `$DAPM_WS`, default
-`~/.dapm-bench`): the simulator's (`$ROBOTWIN_PY`: RoboTwin's runtime, cuRobo and the assets, through HexaShell's
-`setup_robotwin.sh`) and the agents' (`$HEXASHELL_PY`: HexaShell's requirements). Agents that segment pictures use
-HexaShell's SAM3 service; see HexaShell's README for its checkpoint and `scripts/sam3_service.sh`.
+`~/.dapm-bench`): the simulator's (`$ROBOTWIN_PY`: RoboTwin's runtime, cuRobo and the assets) and the agents'
+(`$AGENT_PY`). Agents that segment pictures use a SAM3 service at `$SAM3_URL`: put the checkpoint at
+`$SAM3_CHECKPOINT_PATH` and start it with `bash $SAM3_SERVICE start GPU $SAM3_PORT`.
 
 ## Quick start
 
 ```bash
 source scripts/env.sh
-$HEXASHELL_PY -m pytest -q                                        # unit tests, no simulator
-HEXA_EGL_DEVICE=0 $ROBOTWIN_PY -m pytest -m sim -q tests/sim/test_pen_into_cup.py   # one simulator test
+$AGENT_PY -m pytest -q                                            # unit tests, no simulator
+RENDER_GPU=0 $ROBOTWIN_PY -m pytest -m sim -q tests/sim/test_pen_into_cup.py   # one simulator test
 
 # a task's scripted oracle, end to end (no model): a row in results/oracle/rows.jsonl
-$HEXASHELL_PY experiments/compare.py --tasks pen_into_cup --tiers easy --seeds-per 1 --methods oracle \
+$AGENT_PY experiments/compare.py --tasks pen_into_cup --tiers easy --seeds-per 1 --methods oracle \
     --gpus 0 --parallel 1 --out results/oracle
 
-# your agent on every task, beside the single-agent baseline
-$HEXASHELL_PY experiments/compare.py --tasks demo --tiers easy hard --seeds-per 3 --methods mine hexashell \
+# your agent on every task
+$AGENT_PY experiments/compare.py --tasks demo --tiers easy hard --seeds-per 3 --methods mine \
     --agent "mine=python my_agent.py --socket {socket} --task {task} --seed {seed} --tier {tier} --out {out}" \
     --gpus 0 --parallel 3 --out results/mine --set api_base=URL --set api_key_file=FILE
 ```
 
-The baseline (and any agent built on the harness) needs an OpenAI-compatible model endpoint, given with
+An agent built on the harness needs an OpenAI-compatible model endpoint, given with
 `--set api_base=URL --set api_key_file=FILE`.
 
 ## Layout
@@ -92,11 +91,10 @@ The baseline (and any agent built on the harness) needs an OpenAI-compatible mod
 | `dapm_bench/oracles/` | scripted oracles: per task, and generic primitive cells for templates |
 | `dapm_bench/sim/` | the real-time episode server, the world, state logs for replay |
 | `dapm_bench/validate/` | seeds, feasibility, deletion and blind checks, the template pipeline |
-| `dapm_bench/harness/` | HexaShell's agent on the episode server |
+| `dapm_bench/harness/` | the reference agent runtime on the episode server |
 | `dapm_bench/eval/` | per-episode metrics and their statistics |
 | `dapm_bench/tools/` | videos, start sheets, 3D scene export for replays |
 | `experiments/` | the evaluator (`compare.py`) and the metrics table (`table.py`) |
-| `third_party/hexashell` | HexaShell, a submodule pinned at `e0190dd` (never modified) |
 
 ## License
 

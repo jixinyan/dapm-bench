@@ -1,6 +1,6 @@
 """Where the arms can reach on the table, per grasp angle, from HexaShell's IK (the solver agents' goto uses).
 
-    $HEXASHELL_PY -m dapm_bench.tools.reach_map [--table-z 0.741] > docs/reach_map.md
+    $AGENT_PY -m dapm_bench.tools.reach_map [--table-z 0.741] > docs/reach_map.md
 
 Prints one grid per (arm, pitch, height above the table): '#' reached and clear of the table, '.' not.
 x across (left to right), y down the page from the far edge (+y) to the near one (-y, the robot's side).
